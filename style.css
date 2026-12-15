@@ -1,1 +1,9 @@
-
+body { max-width: 700px; margin: 0 auto; padding: 20px;
+  font-family: Arial, sans-serif; background: #111; color: #eee; }
+img { width: 100%; border-radius: 8px; }
+h1 { font-size: 32px; }
+p { font-size: 18px; line-height: 1.5; }
+.choices a { display: inline-block; margin: 6px 6px 0 0; padding: 12px 18px;
+  background: #0039a6; color: white; text-decoration: none; border-radius: 30px; }
+.choices a:hover { background: #fccc0a; color: #111; }
+.end { color: #fccc0a; font-weight: bold; }
