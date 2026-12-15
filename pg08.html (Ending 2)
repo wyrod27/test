@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Last Train</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Home by sunrise</h1>
+  <p>The first morning train shows up at 5 a.m. You're tired, but you're home.</p>
+  <p class="end">Ending 2 of 3</p>
+  <div class="choices">
+    <a href="index.html">Start over</a>
+  </div>
+</body>
+</html>
