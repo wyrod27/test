@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Last Train</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>The cats' city</h1>
+  <p>The cat leads you to a hidden room where the city's cats hold their meetings. You're their newest member.</p>
+  <p class="end">Ending 3 of 3</p>
+  <div class="choices">
+    <a href="index.html">Start over</a>
+  </div>
+</body>
+</html>
